@@ -1,24 +1,40 @@
-import miImagen from '../assets/mi-imagen.svg'
-import miShape from '../assets/shape.png'
-import Berserk from '../assets/berserk.gif'
-export default function Hero(){
-    return(
-        <section className="w-full h-auto " data-aos="fade-down">
-            <div className="container-section w-[90%] h-auto mt-[70px] mx-auto gap-12 flex flex-col items-center justify-center lg:flex-row lg:justify-between ">
-                <div className="text-hero text-center flex flex-col items-center justify-start gap-7 lg:max-w-[50%] lg:text-left  lg:items-start">
-                <h2 className="font-black text-[#A9A9A9] text-[1.9rem] md:text-[2.3rem] lg:text-[3.7rem] dark:text-[#E5E5E5]">あなたの情熱を次のレベルに引き上げる</h2>
-                <p className="font-bold text-[0.9rem] md:text-[1.3rem] dark:text-[#E5E5E5]">あなたの毎日のアニメとマンガの摂取量。お気に入りのシリーズを一か所で探検し、発見し、最新情報を保ちましょう。</p>
+import Berserk from "../assets/berserk.gif";
 
-                <button className="px-[20px] py-[10px] rounded-[10px] text-[1rem] bg-[#8B0000] text-white lg:text-[1.5rem] ">お問い合わせ</button>
-                
-                
-                </div>
-                <div class=" h-auto w-[60%] relative items-center justify-center flex flex-col lg:max-h-[800px]   mx-auto aspect-square">
-                     
-                    <img data-aos="fade-right" className='h-full w-full z-100 rounded-full object-cover shadow-2xl shadow-[darkgrey]' src={Berserk} alt="" />
-                   
-                </div>
+export function Hero() {
+  return (
+    <section className="relative py-50 overflow-hidden">
+      <div className="max-w-7xl w-[90%] mx-auto">
+        <div className="absolute inset-0 bg-linear-to-b from-transparent via-zinc-100/30 to-transparent dark:via-zinc-900/30 pointer-events-none" />
+        <div className="max-w-7xl mx-auto px-6 lg:px-8">
+          <div className="flex flex-col-reverse lg:flex-row items-center justify-between gap-16">
+            <div className="flex flex-col items-center text-center lg:items-start lg:text-left max-w-2xl">
+              <span className="mb-4 text-sm uppercase tracking-widest text-red-700 font-semibold">
+                Anime & Manga Hub
+              </span>
+              <h1 className="font-extrabold text-zinc-800 dark:text-zinc-100 text-4xl md:text-5xl lg:text-7xl leading-tight">
+                Take your passion to the{" "}
+                <span className="text-red-700">next level</span>
+              </h1>
+              <p className="mt-6 text-zinc-600 dark:text-zinc-300 text-base md:text-lg lg:text-xl leading-relaxed">
+                Your daily dose of anime and manga. Explore and discover your
+                favorite series all in one place, and stay up to date with the
+                latest releases and news.
+              </p>
+              <button className="mt-8 px-8 py-4 rounded-xl bg-red-800 text-white font-semibold text-lg shadow-lg shadow-red-800/30 transition-all duration-300 hover:bg-red-700 hover:scale-105 hover:shadow-red-800/50">
+                Contact Us
+              </button>
             </div>
-        </section>
-    )
+            <div className="relative w-full max-w-md lg:max-w-xl">
+              <div className="absolute inset-0 bg-red-700/20 blur-3xl rounded-full" />
+              <img
+                src={Berserk}
+                alt="Berserk animation"
+                className="relative w-full aspect-square object-cover rounded-full border-4 border-zinc-200 dark:border-zinc-700 shadow-2xl transition-transform duration-500 hover:scale-105"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
 }
